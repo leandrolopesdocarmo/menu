@@ -5,19 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img-pizza/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
 </head>
 <body>
+    
     <header>
-        <h1>Menu</h1>
-        <menu>
+            <div class="banner-container">
+                <img src="img-pizza/banner-pizza-01.jpg" alt="pizza">
+
+            <div class="texto-banner">
+                <h2 >Delivery</h2>
+                <p>A melhores Pizzas da região</p>
+            </div>
+        </div> 
+        
+        <span id="burger" class="material-symbols-outlined" onclick="clickmenu()">menu</span>
+        <nav id="itens">
             <ul>
                 <li><a href="#">Pizza</a></li>
-                <li><a href="#"></a>Bebidas</li>
-                <li><a href="#"></a>Pasteis</li>
-                <li><a href="#"></a>Esfihas</li>
-                <li><a href="#"></a>Sobremesas</li>
+                <li><a href="#">Bebidas</a></li>
+                <li><a href="#">Pasteis</a></li>
+                <li><a href="#">Esfihas</a></li>
+                <li><a href="#">Sobremesas</a></li>
             </ul>
-        </menu>
+        </nav>
     </header>
     <main>
         <article>
@@ -28,6 +40,16 @@
             <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Asperiores doloremque neque ullam alias praesentium! Possimus quos in blanditiis libero dolorem perferendis corporis nesciunt totam ab, quibusdam, quam, soluta consequuntur nam.</p>
         </article>
     </main>
+
+    <script>
+        function clickmenu(){
+           if ( itens.style.display == "block"){
+            itens.style.display = "none"
+           } else{
+            itens.style.display = "block"
+           }
+        }
+    </script>
     <footer>
          Contato:cel:(11)96366-4840 - Email:leandrolopesdocarmo82@gmail.com<br>
         &copy;2026-Todos direitos reservados

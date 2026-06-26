@@ -1,5 +1,119 @@
 @charset "UTF-8";
 
+@font-face {
+    font-family: "PIZZARIA";
+    src: url(../fonts/PIZZARIA.ttf);
+}
+
 *{
     font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: grey;
+}
+
+header > h1{
+    padding: 10px;
+    text-align: center;
+    font-size: 70px;
+}
+
+.banner-container {
+    width: 100%;       /* Largura total do banner na tela */
+    height: 350px;     /* Defina a altura exata que você deseja aqui */
+    position: relative;
+    overflow: hidden;  /* Corta o que passar do tamanho do container */
+  }
+  
+  .banner-container img {
+    display: block;
+    width: 100%;       /* Obriga a imagem a ocupar a largura do container */
+    height: 100%;      /* Obriga a imagem a ocupar a altura do container */
+
+    object-fit: cover; /* Recorta a imagem para caber sem distorcer ou esticar */
+  }
+
+  .texto-banner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+}
+
+.texto-banner h2 {
+    font-size: 4em;
+   
+}
+
+.texto-banner p {
+    font-size: 1.4em;
+}
+  
+  h1{
+    font-family: "PIZZARIA";
+}
+
+span#burger{
+    background-color: rgb(70, 70, 70);
+    color: rgb(36, 255, 36);
+    display: block;
+    text-align: center;
+    padding:10px;
+}
+
+span#burger:hover{
+    background-color: green;
+}
+
+nav{
+    display: none;
+}
+
+nav > ul{
+    list-style-type: none;
+}
+
+nav > ul > li > a {
+    display: block;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    background-color: green;
+    color: white;
+    border-top: black solid;
+}
+nav > ul > li > a:hover{
+    background-color: rgb(7, 255, 7);
+    color: black;
+}
+
+main{
+    width: 90vw;
+    background-color: aliceblue;
+    margin: auto;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+article > h2{
+    padding: 10px;
+
+}
+
+article > p{
+    text-align: justify;
+    margin-bottom: 20px;
+    text-indent: 20px;
+}
+
+footer{
+    background-color: rgba(0, 0, 0, 0.616);
+    color: aliceblue;
 }
